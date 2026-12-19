@@ -1,19 +1,11 @@
-# Dependencies
 node_modules/
-
-# Environment files
 .env
 .env.*
 !.env.example
-
-# Build files
 dist/
 dist-ssr/
-
-# Logs
 *.log
-
-# Editor files
+npm-debug.log*
+.DS_Store
 .vscode/
 .idea/
-.DS_Store
