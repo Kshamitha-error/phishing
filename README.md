@@ -210,6 +210,38 @@ All generated code was integrated and tested locally, and the developer independ
 
 **Live Application:** [PhishGuard](https://phishing-bjgl3wmn7-kshamitha-errors-projects.vercel.app/)
 
+
+
+## Screenshots
+
+### Project Interface
+
+![Screenshot 1](screenshots/screenshot1.png)
+
+![Screenshot 2](screenshots/screenshot2.png)
+
+### Message Scanning
+
+![Screenshot 3](screenshots/screenshot3.png)
+
+![Screenshot 4](screenshots/screenshot4.png)
+
+### URL Checking
+
+![Screenshot 5](screenshots/screenshot5.png)
+
+![Screenshot 6](screenshots/screenshot6.png)
+
+### Email Breach Checking
+
+![Screenshot 7](screenshots/screenshot7.png)
+
+![Screenshot 8](screenshots/screenshot8.png)
+
+### Additional Project Screenshots
+
+![Screenshot 9](screenshots/screenshot9.png)
+
 ## Project Demo
 
 Watch the complete demonstration of PhishGuard:
