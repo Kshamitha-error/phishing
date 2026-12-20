@@ -198,21 +198,35 @@ The application was also manually tested for:
 ## AI-Assisted Development
 
 AI tools were used as development assistants throughout the PhishGuard project. Code0 and ChatGPT were used for different development tasks.
-
 ### Code0 VS Code Extension
 
-Code0 was briefly used during the development process for project understanding and code review.
+Code0 was used during development to understand the project structure, review implementation logic and identify potential improvements.
 
-**Activity 1: Project Understanding**
-- Used Code0 to inspect the existing project structure and understand the main application files.
-- Reviewed its suggestions against the actual implementation.
-- Outcome: Gained an overview of the frontend, backend, database model and API structure.
+**Activity 1: Project Structure Analysis**
+- Asked Code0 to inspect the project files and understand the frontend, backend, database model and API routes.
+- Reviewed the files and its explanation to understand how the application components interact.
+- Outcome: Gained a clearer understanding of the application architecture.
 
 **Activity 2: Classifier Review**
-- Used Code0 to review the message classification service.
-- Examined its suggestions for improving the classifier and test coverage.
-- Independently reviewed the existing implementation and continued development based on the project's requirements.
-- Outcome: Identified possible areas for improvement in classification and testing.
+- Used Code0 to inspect the message classification module.
+- Reviewed its suggestions concerning classification logic and test coverage.
+- Outcome: Identified potential improvements to the educational Naive Bayes classifier.
+
+**Activity 3: API Validation and Error Handling Review**
+- Asked Code0 to inspect the Express API routes without modifying files.
+- It identified potential issues involving request validation, malformed input, database errors, external API responses and HTTP status codes.
+- Reviewed the findings against the existing implementation.
+- Outcome: Created a list of areas for further validation and error-handling improvements.
+
+**Activity 4: Backend Test Coverage Review**
+- Asked Code0 to inspect the existing backend tests and identify missing test cases.
+- It identified that classifier tests existed, but API routes, database operations and external API failures had no automated tests.
+- It recommended additional tests for malformed requests, invalid URLs, database errors, provider failures and unseen classifier examples.
+- Outcome: Identified testing gaps and priorities for improving backend reliability.
+
+### Independent Verification
+
+Code0 suggestions were treated as recommendations rather than automatically accepted changes. The implementation was reviewed and tested independently before changes were incorporated.
 
 ### ChatGPT Assistance
 
