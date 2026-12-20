@@ -210,6 +210,12 @@ All generated code was integrated and tested locally, and the developer independ
 
 **Live Application:** [PhishGuard](https://phishing-bjgl3wmn7-kshamitha-errors-projects.vercel.app/)
 
+## Project Demo
+
+Watch the complete demonstration of PhishGuard:
+
+[Watch PhishGuard Demo](https://drive.google.com/file/d/1Vodb_M9D4HxF_9Un7pcmiAfJDSrigRXC/view?usp=sharing)
+
 **GitHub Repository:** [PhishGuard GitHub](https://github.com/Kshamitha-error/phishing)
 
 PhishGuard is deployed using Vercel (frontend), Render (backend), and MongoDB Atlas (database).
