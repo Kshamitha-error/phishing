@@ -206,6 +206,14 @@ AI assistance through ChatGPT was used during development for:
 
 All generated code was integrated and tested locally, and the developer independently verified the application workflows.
 
+## Live Demo
+
+**Live Application:** [PhishGuard](https://phishing-bjgl3wmn7-kshamitha-errors-projects.vercel.app/)
+
+**GitHub Repository:** [PhishGuard GitHub](https://github.com/Kshamitha-error/phishing)
+
+PhishGuard is deployed using Vercel (frontend), Render (backend), and MongoDB Atlas (database).
+
 ## Author
 
 **Kshamitha**
