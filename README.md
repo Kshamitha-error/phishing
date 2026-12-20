@@ -197,14 +197,38 @@ The application was also manually tested for:
 
 ## AI-Assisted Development
 
-AI assistance through ChatGPT was used during development for:
-- Understanding project requirements and planning the application architecture.
-- Assistance with React frontend and Express backend implementation.
-- Reviewing and improving input validation and error handling.
-- Understanding API integrations and debugging.
-- Preparing and reviewing test cases and documentation.
+AI tools were used as development assistants throughout the PhishGuard project. Code0 and ChatGPT were used for different development tasks.
 
-All generated code was integrated and tested locally, and the developer independently verified the application workflows.
+### Code0 VS Code Extension
+
+Code0 was briefly used during the development process for project understanding and code review.
+
+**Activity 1: Project Understanding**
+- Used Code0 to inspect the existing project structure and understand the main application files.
+- Reviewed its suggestions against the actual implementation.
+- Outcome: Gained an overview of the frontend, backend, database model and API structure.
+
+**Activity 2: Classifier Review**
+- Used Code0 to review the message classification service.
+- Examined its suggestions for improving the classifier and test coverage.
+- Independently reviewed the existing implementation and continued development based on the project's requirements.
+- Outcome: Identified possible areas for improvement in classification and testing.
+
+### ChatGPT Assistance
+
+ChatGPT was also used during development for:
+- Planning the application architecture and features.
+- Understanding and implementing React frontend components.
+- Developing Express backend APIs and MongoDB integration.
+- Debugging deployment and API errors.
+- Reviewing validation, error handling and test cases.
+- Preparing project documentation.
+
+### Independent Verification
+
+Development suggestions were reviewed before being used. Application workflows, API responses, database connectivity, backend tests and frontend production builds were independently checked.
+
+AI tools were used as development assistance, while implementation decisions and verification were carried out by the developer.
 
 ## Live Demo
 
